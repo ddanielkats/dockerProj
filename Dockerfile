@@ -1,9 +1,8 @@
-# syntax=docker/dockerfile:1
 FROM python:3.15-slim
 
-WORKDIR .
+WORKDIR /app
 
-COPY . .
+COPY back.py .
 
 RUN pip install streamlit \
     && apt-get update \
