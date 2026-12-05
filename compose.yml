@@ -1,6 +1,6 @@
 services:
-  app:
-    container_name: app
+  app1:
+    container_name: app1
     build: .
     expose:
       - 8501
@@ -8,6 +8,17 @@ services:
       PYTHONUNBUFFERED: 1
     depends_on:
       - db
+
+  # app2:
+  #   container_name: app2
+  #   build: .
+  #   expose:
+  #     - 8501
+  #   environment:
+  #     PYTHONUNBUFFERED: 1
+  #   depends_on:
+  #     - db
+
 
   db:
     container_name: db
@@ -30,7 +41,8 @@ services:
     ports:
       - 80:80
     depends_on: 
-      - app
+      - app1
+      #- app2
 
 
 
