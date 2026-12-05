@@ -8,7 +8,7 @@ RUN pip install streamlit \
     && pip install psycopg2
 
 COPY back.py .
-
+COPY front.py .
 
 EXPOSE 8501
 

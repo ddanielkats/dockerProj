@@ -1,3 +1,12 @@
+data_test
+*.data_test
+vol/*
+*/data_test
+vol/data_test/*
+vol/
+vol/data_test/
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
