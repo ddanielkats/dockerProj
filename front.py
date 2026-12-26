@@ -1,16 +1,18 @@
 import streamlit as st
-import back
+import requests
 
 st.title("My Streamlit App")
 st.write("Welcome to my Streamlit application! This is a simple " \
 "example of how to use Streamlit to create interactive web applications with Python.")
-
-
+API_URL = "http://proxy/back"
 
 def log ():
-    back.log(dict(st.session_state))
-    
-
+    print("requesting requestttttt")
+    p = {
+        "state" : str(st.session_state)
+    }
+    res = requests.get(url=API_URL, params= p)
+    print(res.text)
 
 
 

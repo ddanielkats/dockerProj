@@ -2,12 +2,12 @@ FROM python:3.15-slim
 
 WORKDIR /app
 
-RUN pip install streamlit \
-    && apt-get update \
-    && apt-get -y install libpq-dev gcc \
-    && pip install psycopg2
+RUN pip install streamlit
+    #&& apt-get update \
+    #&& apt-get -y install libpq-dev gcc
+    #&& pip install psycopg2
 
-COPY back.py .
+#COPY back.py .
 COPY front.py .
 
 EXPOSE 8501
